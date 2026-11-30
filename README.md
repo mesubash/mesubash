@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg" width="720" alt="A small ghost named mort peeks over a terminal. whoami: Subash Singh Dhami, software engineer. I build products end to end, from the interface people touch to the systems they never see. Web, mobile, backend, infrastructure, and a little ML research.">
+  <img src="assets/terminal.svg" width="720" alt="A small ghost named mort peeks over a terminal. whoami: Subash Singh Dhami, software engineer. I turn messy problems into software that feels simple to use and stays easy to change long after it ships. Building products end to end, and fixing things upstream.">
 </p>
 
 <br>
@@ -11,6 +11,10 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mesubash/mesubash/output/snake-dark.svg">
     <img src="https://raw.githubusercontent.com/mesubash/mesubash/output/snake.svg" alt="Contribution graph being eaten by a snake" width="100%">
   </picture>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mesubash/mesubash/output/orgs.svg" alt="Organizations I have contributed to">
 </p>
 
 <p align="center">
