@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="374" viewBox="0 0 720 374" role="img" aria-label="Terminal: whoami, Subash Singh Dhami, software engineer. I build products end to end, from the interface people touch to the systems they never see. Web, mobile, backend, infrastructure, and a little ML research.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'JetBrains Mono',Menlo,Consolas,monospace;font-size:15px}
+.bob{animation:bob 3s ease-in-out infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.look{animation:look 8s ease-in-out infinite}@keyframes look{0%,10%,66%,100%{transform:translateX(0)}22%,34%{transform:translateX(-6px)}46%,58%{transform:translateX(6px)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 8s infinite}@keyframes blink{0%,76%,80%,100%{transform:scaleY(1)}78%{transform:scaleY(.1)}}
+.tap{animation:tap 8s ease-in-out infinite}.tap.r{animation-delay:.25s}@keyframes tap{0%,84%,100%{transform:translateY(0)}87%{transform:translateY(-5px)}90%{transform:translateY(0)}93%{transform:translateY(-3px)}96%{transform:translateY(0)}}
+.cursor{animation:cur 1s steps(1) infinite}@keyframes cur{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><clipPath id="c0"><rect x="44.1" y="148" height="22" width="0"><animate attributeName="width" begin="0.4s" dur="0.36s" from="0" to="63" calcMode="discrete" values="0;9;18;27;36;45;54;63" fill="freeze"/></rect></clipPath><clipPath id="c3"><rect x="44.1" y="212" height="22" width="0"><animate attributeName="width" begin="1.9s" dur="0.78s" from="0" to="127" calcMode="discrete" values="0;9;18;27;36;45;54;63;72;81;90;100;109;118;127" fill="freeze"/></rect></clipPath></defs>
+<g transform="translate(528.6 18.1) scale(0.56) translate(0 -22)"><g class="bob">
+  <path d="M68 180 L68 150 C68 50 188 50 188 150 L188 180 z" fill="#f0f6fc" stroke="#8c959f" stroke-width="3"/>
+  <g class="look">
+   <g class="eye"><ellipse cx="108" cy="104" rx="13" ry="17" fill="#161b22"/><circle cx="104" cy="98" r="5" fill="#fff"/></g>
+   <g class="eye"><ellipse cx="148" cy="104" rx="13" ry="17" fill="#161b22"/><circle cx="144" cy="98" r="5" fill="#fff"/></g>
+  </g>
+  <ellipse cx="88" cy="124" rx="10" ry="6" fill="#f78fb3" opacity=".9"/><ellipse cx="168" cy="124" rx="10" ry="6" fill="#f78fb3" opacity=".9"/>
+  <path d="M118 124 q10 9 20 0" stroke="#161b22" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+</g></g>
+<rect x=".5" y="92.5" width="719" height="281" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 104.5 a12 12 0 0 1 12 -12 h695 a12 12 0 0 1 12 12 v24 h-719 z" fill="#161b22"/>
+<circle cx="22" cy="110" r="6" fill="#f85149"/><circle cx="42" cy="110" r="6" fill="#d29922"/><circle cx="62" cy="110" r="6" fill="#3fb950"/>
+<text x="360.0" y="115" text-anchor="middle" fill="#6e7681" style="font-size:12px">subash@dev: ~</text>
+<g transform="translate(528.6 18.1) scale(0.56)" fill="#f0f6fc">
+  <g class="tap"><circle cx="74" cy="134" r="8"/><circle cx="88" cy="132" r="8"/></g>
+  <g class="tap r"><circle cx="168" cy="132" r="8"/><circle cx="182" cy="134" r="8"/></g>
+</g>
+<text x="26" y="164" opacity="0"><set attributeName="opacity" to="1" begin="0.15000000000000002s" fill="freeze"/><tspan fill="#3fb950">$</tspan></text><text x="44" y="164" fill="#e6edf3" clip-path="url(#c0)">whoami</text><text x="26" y="190" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="1.2s" fill="freeze"/><tspan fill="#e6edf3">Subash Singh Dhami</tspan><tspan fill="#8b949e">  ·  software engineer</tspan></text><text x="26" y="228" opacity="0"><set attributeName="opacity" to="1" begin="1.65s" fill="freeze"/><tspan fill="#3fb950">$</tspan></text><text x="44" y="228" fill="#e6edf3" clip-path="url(#c3)">cat about.txt</text><text x="26" y="254" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="2.9s" fill="freeze"/><tspan fill="#e6edf3">I build products end to end, from the interface people touch</tspan></text><text x="26" y="280" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="3.0s" fill="freeze"/><tspan fill="#e6edf3">to the systems they never see.</tspan></text><text x="26" y="306" xml:space="preserve" opacity="0"><set attributeName="opacity" to="1" begin="3.2s" fill="freeze"/><tspan fill="#8b949e">Web, mobile, backend, infrastructure, and a little ML research.</tspan></text><g opacity="0"><set attributeName="opacity" to="1" begin="3.8s" fill="freeze"/><text x="26" y="344" fill="#3fb950">$</text><rect class="cursor" x="44" y="331" width="9" height="17" fill="#e6edf3"/></g>
+</svg>
