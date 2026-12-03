@@ -18,10 +18,7 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mesubash&show_icons=true&count_private=true&hide_border=true&hide_title=true&hide_rank=true&hide=stars&show=prs_merged&card_width=400&theme=github_dark&bg_color=0d1117">
-    <img src="https://github-readme-stats.vercel.app/api?username=mesubash&show_icons=true&count_private=true&hide_border=true&hide_title=true&hide_rank=true&hide=stars&show=prs_merged&card_width=400&theme=default&bg_color=ffffff" alt="GitHub stats: commits, pull requests, issues and repositories contributed to" height="170">
-  </picture>
+  <img src="https://raw.githubusercontent.com/mesubash/mesubash/output/stats.svg" alt="GitHub stats: commits, pull requests, issues and repositories contributed to" height="170">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mesubash&hide_border=true&disable_animations=true&card_width=400&theme=github-dark-blue&background=0d1117&ring=8b949e&fire=e6edf3&currStreakLabel=e6edf3">
     <img src="https://streak-stats.demolab.com?user=mesubash&hide_border=true&disable_animations=true&card_width=400&theme=default&background=ffffff&ring=59636e&fire=1f2328&currStreakLabel=1f2328&currStreakNum=1f2328&sideNums=1f2328&dates=59636e&sideLabels=59636e&stroke=d0d7de" alt="Contribution streak" height="170">
